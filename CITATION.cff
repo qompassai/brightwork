@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "brightwork"
+abstract: "Brightwork: a local-first photo-enhancement library in Rust - hash-pinned ONNX model manager (matting, inpainting, face restoration) that embeds as finishing tools inside media producers. Name reservation; implementation in development."
+authors:
+  - name: "Qompass AI"
+version: 0.1.0
+date-released: 2026-12-08
+repository-code: "https://github.com/Qompass/brightwork"
+license: Apache-2.0
