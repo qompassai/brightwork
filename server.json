@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "ai.qompass/brightwork/generated-from": {
+        "date": "2026-12-11",
+        "generator": "fleet shape-cure lane C 2026-12-11 (authored from repo manifest + README; not install-generated)",
+        "sourceCommit": "3899e98"
+      },
+      "ai.qompass/identity": {
+        "about": "https://qompass.ai/about",
+        "contact": "mailto:map@qompass.ai",
+        "cratesIoMaintainer": "https://crates.io/users/PhaedrusFlow",
+        "githubMaintainer": "https://github.com/PhaedrusFlow",
+        "githubOrganization": "https://github.com/qompassai",
+        "gitlabMaintainer": "https://gitlab.com/PhaedrusFlow",
+        "huggingFace": "https://huggingface.co/qompass",
+        "mcpCatalog": "https://qompass.ai/solutions/mcp-servers/",
+        "orcid": "https://orcid.org/0000-0002-0302-4812",
+        "publisher": "Qompass AI",
+        "zenodoCommunity": "https://zenodo.org/communities/qompassai"
+      }
+    }
+  },
+  "description": "Brightwork: a local-first photo-enhancement library in Rust - hash-pinned ONNX model manager (matting, inpainting, face restoration) that embeds as finishing tools inside media producers. Name reservation; implementation in development. No binary is installed: the invocation is the declared /opt path of record and no install-generated identity exists.",
+  "name": "ai.qompass/brightwork",
+  "packages": [
+    {
+      "identifier": "brightwork",
+      "registryType": "cargo",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/qompassai/brightwork"
+  },
+  "title": "Brightwork",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/qompassai/brightwork"
+}

@@ -1,0 +1,61 @@
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-11",
+            "generator": "fleet shape-cure lane C 2026-12-11 (authored from repo manifest + README; not install-generated)",
+            "sourceCommit": "3899e98"
+          },
+          "implementation": "rust-library",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/brightwork/bin/brightwork",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/brightwork"
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Brightwork: a local-first photo-enhancement library in Rust - hash-pinned ONNX model manager (matting, inpainting, face restoration) that embeds as finishing tools inside media producers. Name reservation; implementation in development. No binary is installed: the invocation is the declared /opt path of record and no install-generated identity exists.",
+  "documentationUrl": "https://github.com/qompassai/brightwork",
+  "name": "Brightwork",
+  "provider": {
+    "organization": "Qompass AI",
+    "url": "https://qompass.ai"
+  },
+  "skills": [
+    {
+      "description": "Matting, inpainting, and face restoration behind a provider trait, with a hash-pinned ONNX model manager.",
+      "id": "photo-finishing",
+      "name": "Photo finishing",
+      "tags": [
+        "mcp",
+        "brightwork"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/brightwork/bin/brightwork"
+    }
+  ],
+  "version": "0.1.0"
+}
